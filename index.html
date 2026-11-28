@@ -35,7 +35,9 @@
 
   <div class="ym-grid">
 
-    <aside class="ym-side">
+    <button type="button" class="ym-filter-toggle" id="ym-filter-toggle" aria-expanded="false" aria-controls="ym-side" data-i18n="filtros_boton">Filtros y envío</button>
+
+    <aside class="ym-side" id="ym-side">
       <section class="ym-card">
         <h2 class="ym-card__title" data-i18n="filtrar">Filtrar</h2>
 
@@ -68,11 +70,11 @@
 
     <main class="ym-main">
       <div class="ym-tabs" role="tablist" aria-label="Formato">
-        <button type="button" role="tab" id="ym-tab-500" class="ym-tab" aria-selected="true" data-weight="500g">
-          <span data-i18n="medio_kilo">Medio kilo</span> <span class="ym-tab__count" id="ym-count-500">–</span>
-        </button>
-        <button type="button" role="tab" id="ym-tab-1000" class="ym-tab" aria-selected="false" data-weight="1kg">
+        <button type="button" role="tab" id="ym-tab-1000" class="ym-tab" aria-selected="true" data-weight="1kg">
           <span data-i18n="un_kilo">Un kilo</span> <span class="ym-tab__count" id="ym-count-1000">–</span>
+        </button>
+        <button type="button" role="tab" id="ym-tab-500" class="ym-tab" aria-selected="false" data-weight="500g">
+          <span data-i18n="medio_kilo">Medio kilo</span> <span class="ym-tab__count" id="ym-count-500">–</span>
         </button>
       </div>
 
