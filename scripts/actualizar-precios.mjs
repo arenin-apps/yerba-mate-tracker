@@ -61,8 +61,9 @@ function decodificar(texto) {
 }
 
 // Packs de varias unidades: el precio por kilo saldría mal, así que los dejamos fuera.
+// Cubre "3 x 1kg", "500g x 2", "Pack 2", "2 pack", "value pack", etc.
 function esMultipack(titulo) {
-  return /\d+\s*x\s*\d+\s*g|pack of \d|combo|bundle|\bset\b/i.test(titulo);
+  return /\b(?:[2-9]|[1-9]\d+)\s*x\s*\d+(?:[.,]\d+)?\s*(?:kg|kilos?|grams?|grs?|g)\b|\d\s?(?:kg|g)\s*x\s*(?:[2-9]|[1-9]\d)\b(?!\s*(?:kg|g\b))|\bpack (?:of )?(?:[2-9]|[1-9]\d)\b|\b(?:[2-9]|[1-9]\d)[\s-]?(?:pack|packs|packets)\b|multi-?pack|twin ?pack|value pack|combo|bundle|\bset\b/i.test(titulo);
 }
 
 function detectarMarca(titulo) {
@@ -72,16 +73,33 @@ function detectarMarca(titulo) {
   return { Taragui: 'Taragüi', Union: 'Unión', CBSe: 'CBSé', Pipore: 'Piporé' }[encontrada] || encontrada;
 }
 
+// Todos los pesos distintos que menciona un título, en gramos.
+function pesosMencionados(titulo) {
+  const t = String(titulo).toLowerCase()
+    .replace(/(\d),(\d{3})\s?g\b/g, '$1$2g')        // 1,000g
+    .replace(/(\d),(\d)/g, '$1.$2')                  // 0,5 kg
+    .replace(/\+\s*\d+\s?(g|gr|grams?)\b/g, ' ');    // "+ 40g" de regalo
+  const pesos = new Set();
+  for (const m of t.matchAll(/(\d+(?:\.\d+)?)\s?(kg|kilos?|grams?|grs?|g)\b/g)) {
+    const n = parseFloat(m[1]);
+    pesos.add(Math.round(m[2].startsWith('k') ? n * 1000 : n));
+  }
+  return [...pesos];
+}
+
 function detectarPeso(titulo) {
-  const t = titulo.toLowerCase().replace(',', '.');
-  if (/\b1\s?kg\b|\b1000\s?g\b/.test(t)) return { weight: '1kg', grams: 1000 };
-  if (/\b500\s?g\b|\b0\.5\s?kg\b/.test(t)) return { weight: '500g', grams: 500 };
+  const pesos = pesosMencionados(titulo);
+  // Si menciona más de un peso ("500g, 1kg") no sabemos a cuál corresponde el precio.
+  if (pesos.length !== 1) return null;
+  if (pesos[0] === 1000) return { weight: '1kg', grams: 1000 };
+  if (pesos[0] === 500) return { weight: '500g', grams: 500 };
   return null;
 }
 
-// Fuera accesorios y termos, que también llevan "mate" en el nombre.
+// Fuera accesorios, termos, latas dosificadoras y saquitos, que también llevan "mate".
+// Con límites de palabra: "straw" a secas descartaba también los sabores "strawberry".
 function esAccesorio(titulo) {
-  return /(bombilla|gourd|calabaza|термо|thermos|termo|cup|set|kit|straw|matera)/i.test(titulo.toLowerCase());
+  return /\b(bombillas?|gourds?|calabazas?|thermos|termos?|cups?|sets?|kits?|straws?|matera|yerbero|dispenser|dispensing|tin|tea ?bags?|saquitos|cocido)\b|термо/i.test(titulo);
 }
 
 function esYerba(titulo) {
@@ -114,7 +132,9 @@ async function shopify({ tienda, dominio, coleccion }) {
         const nombre = `${titulo} ${decodificar(v.title || '')}`;
         if (esMultipack(nombre)) continue;
 
-        const peso = detectarPeso(nombre) || detectarPeso(titulo);
+        // Si la variante dice su peso, manda ella; si no, el del producto.
+        const variante = decodificar(v.title || '');
+        const peso = pesosMencionados(variante).length ? detectarPeso(variante) : detectarPeso(titulo);
         const marca = detectarMarca(titulo);
         const precio = parseFloat(v.price);
         if (!peso || !marca || !Number.isFinite(precio) || precio <= 0) continue;
