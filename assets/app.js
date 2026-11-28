@@ -12,7 +12,7 @@
     items: [],
     envios: {},
     actualizado: null,
-    peso: '500g',
+    peso: '1kg',
     marcas: [],
     tiendas: [],
     conEnvio: false
@@ -41,6 +41,7 @@
       envio: 'Delivery',
       sumar_envio: 'Include delivery in the price',
       nota_envio: 'This adds standard delivery for a single pack. Buying several packs is almost always cheaper.',
+      filtros_boton: 'Filters and delivery',
       medio_kilo: 'Half a kilo',
       un_kilo: 'One kilo',
       ordenar_por: 'Sort by',
@@ -86,6 +87,7 @@
       servidor: 'The server replied '
     },
     es: {
+      filtros_boton: 'Filtros y envío',
       boton: 'English',
       boton_aria: 'Switch to English',
       mas_baratos: 'Los {n} más baratos',
@@ -272,7 +274,10 @@
   function pintarEnvios() {
     var lista = $('ym-shipping');
     lista.innerHTML = '';
-    Object.keys(state.envios).forEach(function (tienda) {
+    // Solo las tiendas que hoy aportan algún producto.
+    Object.keys(state.envios).filter(function (tienda) {
+      return state.items.some(function (i) { return i.shop === tienda; });
+    }).forEach(function (tienda) {
       var e = state.envios[tienda];
       var li = document.createElement('li');
       var izq = document.createElement('div');
@@ -414,6 +419,12 @@
 
     $('ym-lang').addEventListener('click', cambiarIdioma);
     if (idioma === 'en') aplicarIdioma();
+
+    // En pantallas chicas los filtros van plegados para que se vean antes los precios.
+    if ($('ym-filter-toggle')) $('ym-filter-toggle').addEventListener('click', function () {
+      var abierto = $('ym-side').classList.toggle('ym-side--open');
+      this.setAttribute('aria-expanded', String(abierto));
+    });
 
     $('ym-search').addEventListener('input', aplicar);
     $('ym-sort').addEventListener('change', aplicar);
