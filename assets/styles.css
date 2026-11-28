@@ -248,3 +248,21 @@ body { background: #121a0e; margin: 0; }
   border: 1px solid rgba(224,169,95,.45);
 }
 .ym-lang:hover { background: var(--gourd); border-color: var(--gourd); color: #1a2412; }
+
+/* --- Filtros plegables en pantallas chicas ---
+   En el celular los filtros ocupaban dos pantallas antes de llegar a los
+   precios: se pliegan detrás de un botón. En escritorio no cambia nada. */
+.ym-filter-toggle { display: none; }
+
+@media (max-width: 860px) {
+  .ym-filter-toggle {
+    display: block; width: 100%; font: inherit; font-size: 14px; font-weight: 700; cursor: pointer;
+    padding: 12px 14px; border-radius: var(--radio);
+    background: var(--panel); color: var(--gourd); border: 1px solid var(--linea);
+  }
+  .ym-filter-toggle::after { content: ' ▾'; }
+  .ym-filter-toggle[aria-expanded="true"]::after { content: ' ▴'; }
+  .ym-side:not(.ym-side--open) { display: none; }
+  .ym-hero { margin-bottom: 14px; }
+  .ym-grid { gap: 14px; }
+}
