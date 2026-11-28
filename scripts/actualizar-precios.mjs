@@ -61,9 +61,9 @@ function decodificar(texto) {
 }
 
 // Packs de varias unidades: el precio por kilo saldría mal, así que los dejamos fuera.
-// Cubre "3 x 1kg", "500g x 2", "Pack 2", "2 pack", "value pack", etc.
+// Cubre "3 x 1kg", "500g x 2", "Pack 2", "Box of 10", "2 pack", "value pack", etc.
 function esMultipack(titulo) {
-  return /\b(?:[2-9]|[1-9]\d+)\s*x\s*\d+(?:[.,]\d+)?\s*(?:kg|kilos?|grams?|grs?|g)\b|\d\s?(?:kg|g)\s*x\s*(?:[2-9]|[1-9]\d)\b(?!\s*(?:kg|g\b))|\bpack (?:of )?(?:[2-9]|[1-9]\d)\b|\b(?:[2-9]|[1-9]\d)[\s-]?(?:pack|packs|packets)\b|multi-?pack|twin ?pack|value pack|combo|bundle|\bset\b/i.test(titulo);
+  return /\b(?:[2-9]|[1-9]\d+)\s*x\s*\d+(?:[.,]\d+)?\s*(?:kg|kilos?|grams?|grs?|g)\b|\d\s?(?:kg|g)\s*x\s*(?:[2-9]|[1-9]\d)\b(?!\s*(?:kg|g\b))|\b(?:pack|box|case|carton|lot) (?:of )?(?:[2-9]|[1-9]\d)\b|\b(?:[2-9]|[1-9]\d)[\s-]?(?:pack|packs|packets)\b|multi-?pack|twin ?pack|value pack|combo|bundle|\bset\b/i.test(titulo);
 }
 
 function detectarMarca(titulo) {
