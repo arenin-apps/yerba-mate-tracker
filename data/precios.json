@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-29T09:13:38.446Z",
+  "actualizado": "2026-12-30T09:03:35.768Z",
   "fuentesConError": [],
   "afiliados": false,
   "envios": {
@@ -211,12 +211,12 @@
       "title": "Yerba Mate Rosamonte with stems ,1 kg (Pack of 1)",
       "weight": "1kg",
       "grams": 1000,
-      "price": 6.97,
+      "price": 7.18,
       "shop": "Amazon",
       "url": "https://www.amazon.co.uk/Yerba-Mate-Rosamonte-Stems-Misc/dp/B002ZBBTLG/",
-      "isPromo": true,
-      "promoKey": "rebajado",
-      "promoDetails": "Rebajado"
+      "isPromo": false,
+      "promoKey": "",
+      "promoDetails": ""
     },
     {
       "brand": "Playadito",
@@ -279,6 +279,17 @@
       "promoDetails": ""
     },
     {
+      "brand": "Guarani",
+      "title": "Guarani Fresco 0.5kg",
+      "weight": "500g",
+      "grams": 500,
+      "price": 3.76,
+      "shop": "MateMundo",
+      "url": "https://www.matemundo.co.uk/product-eng-9854-Guarani-Fresco-0-5kg.html",
+      "isPromo": false,
+      "promoDetails": ""
+    },
+    {
       "brand": "Unión",
       "title": "Yerba Mate Union Suave (1x1Kg)",
       "weight": "1kg",
@@ -292,18 +303,6 @@
     },
     {
       "brand": "Rosamonte",
-      "title": "Yerba Mate Rosamonte Especial 1kg (With Stems)",
-      "weight": "1kg",
-      "grams": 1000,
-      "price": 7.69,
-      "shop": "Amazon",
-      "url": "https://www.amazon.co.uk/Yerba-Mate-Rosamonte-Especial-Stems/dp/B004B607MU/",
-      "isPromo": false,
-      "promoKey": "",
-      "promoDetails": ""
-    },
-    {
-      "brand": "Rosamonte",
       "title": "Rosamonte Yerba Mate Tea Traditional 1kg - Maturation time is 12 months | Detox and energy drink",
       "weight": "1kg",
       "grams": 1000,
@@ -312,6 +311,17 @@
       "url": "https://www.amazon.co.uk/%F0%9F%8C%BFRosamonte-Yerba-Mate-Tea-Traditional/dp/B094JTH7SP/",
       "isPromo": false,
       "promoKey": "",
+      "promoDetails": ""
+    },
+    {
+      "brand": "Rio Parana",
+      "title": "Rio Parana Silueta 0.5kg",
+      "weight": "500g",
+      "grams": 500,
+      "price": 3.9,
+      "shop": "MateMundo",
+      "url": "https://www.matemundo.co.uk/product-eng-10547-Rio-Parana-Silueta-0-5kg.html",
+      "isPromo": false,
       "promoDetails": ""
     },
     {
@@ -436,48 +446,12 @@
     },
     {
       "brand": "Amanda",
-      "title": "Amanda Yerba Mate Tea Traditional 1 kg | Yerba Mate Argentina |Detox and energy drink",
-      "weight": "1kg",
-      "grams": 1000,
-      "price": 7.99,
-      "shop": "Amazon",
-      "url": "https://www.amazon.co.uk/Amanda-Traditional-Pressed-Argentina-energy/dp/B09LRG94KN/",
-      "isPromo": false,
-      "promoKey": "",
-      "promoDetails": ""
-    },
-    {
-      "brand": "Amanda",
       "title": "Yerba Mate Amanda Roja 1 kg",
       "weight": "1kg",
       "grams": 1000,
       "price": 8.25,
       "shop": "Amazon",
       "url": "https://www.amazon.co.uk/Amanda-Yerba-Mate-Roja/dp/B004HVNAAK/",
-      "isPromo": false,
-      "promoKey": "",
-      "promoDetails": ""
-    },
-    {
-      "brand": "Playadito",
-      "title": "Yerba Mate Playadito Original 1 kg, Pack of 1 - Argentina Loose Leaf Matte Blend With Stems and Leaves, Argentinian Tea",
-      "weight": "1kg",
-      "grams": 1000,
-      "price": 8.36,
-      "shop": "Amazon",
-      "url": "https://www.amazon.co.uk/Yerba-Mate-Playadito-Loose-Stems/dp/B006JY59TI/",
-      "isPromo": false,
-      "promoKey": "",
-      "promoDetails": ""
-    },
-    {
-      "brand": "Pajarito",
-      "title": "Yerba Mate Pajarito Traditional 1kg",
-      "weight": "1kg",
-      "grams": 1000,
-      "price": 8.41,
-      "shop": "Amazon",
-      "url": "https://www.amazon.co.uk/Yerba-Mate-Pajarito-Traditional-1kg/dp/B00512EFOY/",
       "isPromo": false,
       "promoKey": "",
       "promoDetails": ""
@@ -511,9 +485,9 @@
       "title": "Yerba Mate Rosamonte with stems 1KG",
       "weight": "1kg",
       "grams": 1000,
-      "price": 8.95,
+      "price": 8.78,
       "shop": "eBay",
-      "url": "https://www.ebay.co.uk/itm/147744744563?_skw=yerba+mate+1kg&hash=item226645e473:g:z3cAAeSw7v5rL62Z",
+      "url": "https://www.ebay.co.uk/itm/377774799605?_skw=yerba+mate+1kg&hash=item57f521faf5:g:cQgAAeSwgNNrM8v~",
       "isPromo": false,
       "promoKey": "envio_gratis",
       "promoDetails": "Envío gratis"
@@ -591,6 +565,30 @@
       "promoDetails": ""
     },
     {
+      "brand": "Rosamonte",
+      "title": "Yerba Mate Rosamonte with stems ,1 kg (Pack of 1)",
+      "weight": "1kg",
+      "grams": 1000,
+      "price": 9.28,
+      "shop": "eBay",
+      "url": "https://www.ebay.co.uk/itm/397455611448?_skw=yerba+mate+1kg&hash=item5c8a335638:g:7rkAAeSwx6NpV9Ty",
+      "isPromo": false,
+      "promoKey": "envio_gratis",
+      "promoDetails": "Envío gratis"
+    },
+    {
+      "brand": "Rosamonte",
+      "title": "Yerba Mate Rosamonte Especial 1kg (With Stems)",
+      "weight": "1kg",
+      "grams": 1000,
+      "price": 9.28,
+      "shop": "Amazon",
+      "url": "https://www.amazon.co.uk/Yerba-Mate-Rosamonte-Especial-Stems/dp/B004B607MU/",
+      "isPromo": false,
+      "promoKey": "",
+      "promoDetails": ""
+    },
+    {
       "brand": "Playadito",
       "title": "Playadito Yerba Mate NO STEMS - Despalada x 500g",
       "weight": "500g",
@@ -663,16 +661,16 @@
       "promoDetails": ""
     },
     {
-      "brand": "Unión",
-      "title": "Yerba Mate Union Suave (1x1Kg)",
+      "brand": "Amanda",
+      "title": "Amanda Yerba Mate Tea Traditional 1 kg | Yerba Mate Argentina |Detox and energy drink",
       "weight": "1kg",
       "grams": 1000,
-      "price": 9.62,
-      "shop": "eBay",
-      "url": "https://www.ebay.co.uk/itm/287599458052?_skw=yerba+mate+1kg&hash=item42f6437704:g:cCoAAeSwl9hqsOxr",
+      "price": 9.64,
+      "shop": "Amazon",
+      "url": "https://www.amazon.co.uk/Amanda-Traditional-Pressed-Argentina-energy/dp/B09LRG94KN/",
       "isPromo": false,
-      "promoKey": "envio_gratis",
-      "promoDetails": "Envío gratis"
+      "promoKey": "",
+      "promoDetails": ""
     },
     {
       "brand": "Rosamonte",
@@ -685,6 +683,17 @@
       "isPromo": false,
       "promoKey": "envio_gratis",
       "promoDetails": "Envío gratis"
+    },
+    {
+      "brand": "Guarani",
+      "title": "Guarani Mas Inteligente 0.5kg",
+      "weight": "500g",
+      "grams": 500,
+      "price": 4.87,
+      "shop": "MateMundo",
+      "url": "https://www.matemundo.co.uk/product-eng-10529-Guarani-Mas-Inteligente-0-5kg.html",
+      "isPromo": false,
+      "promoDetails": ""
     },
     {
       "brand": "CBSé",
@@ -746,13 +755,24 @@
       "promoDetails": ""
     },
     {
-      "brand": "Guarani",
-      "title": "Guarani Mas Inteligente 0.5kg",
+      "brand": "Yaguar",
+      "title": "Yaguar Berryland 0.5kg",
       "weight": "500g",
       "grams": 500,
       "price": 4.97,
       "shop": "MateMundo",
-      "url": "https://www.matemundo.co.uk/product-eng-10529-Guarani-Mas-Inteligente-0-5kg.html",
+      "url": "https://www.matemundo.co.uk/product-eng-9627-Yaguar-Berryland-0-5kg.html",
+      "isPromo": false,
+      "promoDetails": ""
+    },
+    {
+      "brand": "El Fuego",
+      "title": "El Fuego Energia Guarana 0.5kg",
+      "weight": "500g",
+      "grams": 500,
+      "price": 4.97,
+      "shop": "MateMundo",
+      "url": "https://www.matemundo.co.uk/product-eng-9740-El-Fuego-Energia-Guarana-0-5kg.html",
       "isPromo": false,
       "promoDetails": ""
     },
@@ -822,7 +842,7 @@
       "grams": 1000,
       "price": 9.99,
       "shop": "eBay",
-      "url": "https://www.ebay.co.uk/itm/231272724213?_skw=yerba+mate+1kg&hash=item35d8edb6f5:g:EogAAOxywXFSbY8o&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiInkiTYT23PnK4XrcF7ZssuITmkc30QXUJCwiOkbb8Qd8oOd4KhxRc8Ghrc2pQkxOc7cYuzVL%2FhfRtFYg1VDdWLMnPa5zAtwDWrXCBZaoxpyXYif5FPMxwZC1mbh3OHbHUk%2F9EaYL0QvJvLAVY53RyBBv2zWcId5CIkXI2pCvsAtFPNUtabHESIUMyjrdlU82BsK5AB3tokxttryYpCUG8RrF1FwA%2Fjn4Hg3jLaNrDpW3id31VCZ1UCKRcNvSl%2Betks3C0JlCIHQ86D%2FwSSRP6OTwtlkIk4JNpdtrnpEJC4XA%3D%3D",
+      "url": "https://www.ebay.co.uk/itm/231272724213?_skw=yerba+mate+1kg&hash=item35d8edb6f5:g:EogAAOxywXFSbY8o&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiInkiTYT23PnK4XrcF7ZssuITmkc30QXUJCwiOkbb8Qd8oOd4KhxRc8Ghrc2pQkxOc7cYuzVL%2FhfRtFYg1VDdWLMnPa5zAtwDWrXCBZaoxpyXYif5FPMxwZC1mbh3OHbHWyZ6y8rK1WCZbSd2xFMhp6IGbjkb%2FLHwkQa1ESkc7boqHHMwCkYi6C6SX6mEaqe%2Bg2moIOVAHGp2iJPrrc7HdZIEzEByoYmJnWT%2Fld0cKMhmUmzSbexMmye%2Fuzjwpx%2FL9U60WAhhRFyr1CORVYgb84YTxBwKhwU7SlhsYvtxhX7A%3D%3D",
       "isPromo": false,
       "promoKey": "envio_gratis",
       "promoDetails": "Envío gratis"
@@ -835,6 +855,30 @@
       "price": 10,
       "shop": "Amazon",
       "url": "https://www.amazon.co.uk/Yerba-Cruz-Malta-stems-Grocery/dp/B002ZBE67K/",
+      "isPromo": false,
+      "promoKey": "",
+      "promoDetails": ""
+    },
+    {
+      "brand": "Playadito",
+      "title": "Yerba Mate Playadito Original 1 kg, Pack of 1 - Argentina Loose Leaf Matte Blend With Stems and Leaves, Argentinian Tea",
+      "weight": "1kg",
+      "grams": 1000,
+      "price": 10.09,
+      "shop": "Amazon",
+      "url": "https://www.amazon.co.uk/Yerba-Mate-Playadito-Loose-Stems/dp/B006JY59TI/",
+      "isPromo": false,
+      "promoKey": "",
+      "promoDetails": ""
+    },
+    {
+      "brand": "Pajarito",
+      "title": "Yerba Mate Pajarito Traditional 1kg",
+      "weight": "1kg",
+      "grams": 1000,
+      "price": 10.15,
+      "shop": "Amazon",
+      "url": "https://www.amazon.co.uk/Yerba-Mate-Pajarito-Traditional-1kg/dp/B00512EFOY/",
       "isPromo": false,
       "promoKey": "",
       "promoDetails": ""
@@ -874,24 +918,35 @@
       "promoDetails": ""
     },
     {
-      "brand": "Yaguar",
-      "title": "Yaguar Berryland 0.5kg",
+      "brand": "Guarani",
+      "title": "Guarani Forest Berries 0.5kg",
       "weight": "500g",
       "grams": 500,
       "price": 5.17,
       "shop": "MateMundo",
-      "url": "https://www.matemundo.co.uk/product-eng-9627-Yaguar-Berryland-0-5kg.html",
+      "url": "https://www.matemundo.co.uk/product-eng-11101-Guarani-Forest-Berries-0-5kg.html",
       "isPromo": false,
       "promoDetails": ""
     },
     {
-      "brand": "El Fuego",
-      "title": "El Fuego Energia Guarana 0.5kg",
+      "brand": "Yaguar",
+      "title": "Yaguar Lavender Romance 0.5kg",
       "weight": "500g",
       "grams": 500,
       "price": 5.17,
       "shop": "MateMundo",
-      "url": "https://www.matemundo.co.uk/product-eng-9740-El-Fuego-Energia-Guarana-0-5kg.html",
+      "url": "https://www.matemundo.co.uk/product-eng-12947-Yaguar-Lavender-Romance-0-5kg.html",
+      "isPromo": false,
+      "promoDetails": ""
+    },
+    {
+      "brand": "Guarani",
+      "title": "Guarani Energia Caffeine+ 0.5kg",
+      "weight": "500g",
+      "grams": 500,
+      "price": 5.17,
+      "shop": "MateMundo",
+      "url": "https://www.matemundo.co.uk/product-eng-8348-Guarani-Energia-Caffeine-0-5kg.html",
       "isPromo": false,
       "promoDetails": ""
     },
@@ -955,18 +1010,6 @@
       "promoDetails": "Envío incluido"
     },
     {
-      "brand": "Playadito",
-      "title": "Yerba Mate Playadito Original 1 kg, Pack of 1 - Argentina Loose Leaf Matte Blen",
-      "weight": "1kg",
-      "grams": 1000,
-      "price": 10.61,
-      "shop": "eBay",
-      "url": "https://www.ebay.co.uk/itm/327314584132?_skw=yerba+mate+1kg&hash=item4c35783244:g:tH0AAeSwQUJqgwJA",
-      "isPromo": false,
-      "promoKey": "envio_gratis",
-      "promoDetails": "Envío gratis"
-    },
-    {
       "brand": "Pajarito",
       "title": "Yerba Mate Pajarito Traditional 1kg 1 kg (Pack of 1)",
       "weight": "1kg",
@@ -979,37 +1022,16 @@
       "promoDetails": "Envío gratis"
     },
     {
-      "brand": "Guarani",
-      "title": "Guarani Forest Berries 0.5kg",
-      "weight": "500g",
-      "grams": 500,
-      "price": 5.37,
-      "shop": "MateMundo",
-      "url": "https://www.matemundo.co.uk/product-eng-11101-Guarani-Forest-Berries-0-5kg.html",
+      "brand": "Pajarito",
+      "title": "Yerba Mate Pajarito Elaborada Traditional 1kg THE BEST PRICE - FAST FREE P&P.",
+      "weight": "1kg",
+      "grams": 1000,
+      "price": 10.69,
+      "shop": "eBay",
+      "url": "https://www.ebay.co.uk/itm/358165916850?_skw=yerba+mate+1kg&hash=item53645a2cb2:g:HrcAAeSwMXdpelQR",
       "isPromo": false,
-      "promoDetails": ""
-    },
-    {
-      "brand": "Yaguar",
-      "title": "Yaguar Lavender Romance 0.5kg",
-      "weight": "500g",
-      "grams": 500,
-      "price": 5.37,
-      "shop": "MateMundo",
-      "url": "https://www.matemundo.co.uk/product-eng-12947-Yaguar-Lavender-Romance-0-5kg.html",
-      "isPromo": false,
-      "promoDetails": ""
-    },
-    {
-      "brand": "Guarani",
-      "title": "Guarani Energia Caffeine+ 0.5kg",
-      "weight": "500g",
-      "grams": 500,
-      "price": 5.37,
-      "shop": "MateMundo",
-      "url": "https://www.matemundo.co.uk/product-eng-8348-Guarani-Energia-Caffeine-0-5kg.html",
-      "isPromo": false,
-      "promoDetails": ""
+      "promoKey": "envio_gratis",
+      "promoDetails": "Envío gratis"
     },
     {
       "brand": "Guarani",
@@ -1019,17 +1041,6 @@
       "price": 5.37,
       "shop": "MateMundo",
       "url": "https://www.matemundo.co.uk/product-eng-9850-Guarani-Wild-Jungle-0-5kg.html",
-      "isPromo": false,
-      "promoDetails": ""
-    },
-    {
-      "brand": "Guarani",
-      "title": "Guarani Fresco 0.5kg",
-      "weight": "500g",
-      "grams": 500,
-      "price": 5.37,
-      "shop": "MateMundo",
-      "url": "https://www.matemundo.co.uk/product-eng-9854-Guarani-Fresco-0-5kg.html",
       "isPromo": false,
       "promoDetails": ""
     },
@@ -1053,18 +1064,6 @@
       "price": 5.45,
       "shop": "Urushop",
       "url": "https://urushop.co.uk/shop/yerba-mate/500g/merced-campo-sur/",
-      "isPromo": false,
-      "promoKey": "",
-      "promoDetails": ""
-    },
-    {
-      "brand": "CBSé",
-      "title": "Yerba Mate CBSé Guarana Energy 500g",
-      "weight": "500g",
-      "grams": 500,
-      "price": 5.46,
-      "shop": "Amazon",
-      "url": "https://www.amazon.co.uk/Yerba-Mate-CBS%C3%A9-Guarana-Energy/dp/B01ETFETTE/",
       "isPromo": false,
       "promoKey": "",
       "promoDetails": ""
@@ -1139,17 +1138,6 @@
     },
     {
       "brand": "Rio Parana",
-      "title": "Rio Parana Silueta 0.5kg",
-      "weight": "500g",
-      "grams": 500,
-      "price": 5.57,
-      "shop": "MateMundo",
-      "url": "https://www.matemundo.co.uk/product-eng-10547-Rio-Parana-Silueta-0-5kg.html",
-      "isPromo": false,
-      "promoDetails": ""
-    },
-    {
-      "brand": "Rio Parana",
       "title": "Rio Parana Compuesta con Hierbas 0.5kg",
       "weight": "500g",
       "grams": 500,
@@ -1182,30 +1170,6 @@
       "promoDetails": ""
     },
     {
-      "brand": "Playadito",
-      "title": "Yerba Mate Playadito Original 500gr, Pack of 1 - Argentina Loose Leaf Matte Blend With Stems and Leaves, Argentinian Tea",
-      "weight": "500g",
-      "grams": 500,
-      "price": 5.67,
-      "shop": "Amazon",
-      "url": "https://www.amazon.co.uk/Playadito-Yerba-Mate-500gm/dp/B006JYGURS/",
-      "isPromo": true,
-      "promoKey": "rebajado",
-      "promoDetails": "Rebajado"
-    },
-    {
-      "brand": "Amanda",
-      "title": "Amanda Yerba Mate Tea Traditional 1 kg | Yerba Mate Argentina |Detox and energy",
-      "weight": "1kg",
-      "grams": 1000,
-      "price": 11.42,
-      "shop": "eBay",
-      "url": "https://www.ebay.co.uk/itm/820191663207?_skw=yerba+mate+1kg&hash=itembef73b9467:g:GfQAAeSwpxFqHhhw",
-      "isPromo": false,
-      "promoKey": "envio_gratis",
-      "promoDetails": "Envío gratis"
-    },
-    {
       "brand": "Taragüi",
       "title": "Yerba Mate Taragui Roja 1kg con Palos with Stems",
       "weight": "1kg",
@@ -1225,18 +1189,6 @@
       "price": 11.49,
       "shop": "eBay",
       "url": "https://www.ebay.co.uk/itm/154651716006?_skw=yerba+mate+1kg&hash=item2401f5e9a6:g:31EAAOSwP31haCBm",
-      "isPromo": false,
-      "promoKey": "envio_gratis",
-      "promoDetails": "Envío gratis"
-    },
-    {
-      "brand": "Canarias",
-      "title": "Canarias Yerba Mate 1kg Authentic Brazilian Premium Traditional South American",
-      "weight": "1kg",
-      "grams": 1000,
-      "price": 11.49,
-      "shop": "eBay",
-      "url": "https://www.ebay.co.uk/itm/307317907945?_skw=yerba+mate+1kg&hash=item478d9321e9:g:Yp4AAeSw4rtrE3CQ",
       "isPromo": false,
       "promoKey": "envio_gratis",
       "promoDetails": "Envío gratis"
@@ -1266,6 +1218,18 @@
     },
     {
       "brand": "Amanda",
+      "title": "Amanda Yerba Mate Tea Traditional 1 Kg | Yerba Mate Argentina |Detox and Energy",
+      "weight": "1kg",
+      "grams": 1000,
+      "price": 11.64,
+      "shop": "eBay",
+      "url": "https://www.ebay.co.uk/itm/920033199170?_skw=yerba+mate+1kg&hash=itemd636408442:g:gXIAAeSwlBNqzRl8",
+      "isPromo": false,
+      "promoKey": "envio_gratis",
+      "promoDetails": "Envío gratis"
+    },
+    {
+      "brand": "Amanda",
       "title": "Yerba Mate Amanda Roja 1kg Traditional Loose Leaf Tea Argentine with Stems",
       "weight": "1kg",
       "grams": 1000,
@@ -1287,18 +1251,6 @@
       "isPromo": false,
       "promoKey": "",
       "promoDetails": ""
-    },
-    {
-      "brand": "Rosamonte",
-      "title": "Yerba Mate Rosamonte Especial 1kg (With Stems)",
-      "weight": "1kg",
-      "grams": 1000,
-      "price": 11.84,
-      "shop": "eBay",
-      "url": "https://www.ebay.co.uk/itm/398416189529?_skw=yerba+mate+1kg&hash=item5cc3749859:g:cYsAAeSwfohqsOwn",
-      "isPromo": false,
-      "promoKey": "envio_gratis",
-      "promoDetails": "Envío gratis"
     },
     {
       "brand": "Rosamonte",
@@ -1401,51 +1353,14 @@
       "promoDetails": ""
     },
     {
-      "brand": "Amanda",
-      "title": "Yerba Mate Amanda Roja 500g",
+      "brand": "El Fuego",
+      "title": "El Fuego Menta Limon 0.5kg",
       "weight": "500g",
       "grams": 500,
-      "price": 5.99,
-      "shop": "Amazon",
-      "url": "https://www.amazon.co.uk/Yerba-Mate-Amanda-Roja-500g/dp/B006F31P28/",
+      "price": 5.97,
+      "shop": "MateMundo",
+      "url": "https://www.matemundo.co.uk/product-eng-9744-El-Fuego-Menta-Limon-0-5kg.html",
       "isPromo": false,
-      "promoKey": "",
-      "promoDetails": ""
-    },
-    {
-      "brand": "Taragüi",
-      "title": "Taragui Roja Loose Leaf Yerba Mate with Stems 500g",
-      "weight": "500g",
-      "grams": 500,
-      "price": 5.99,
-      "shop": "Amazon",
-      "url": "https://www.amazon.co.uk/Taragui-Roja-Loose-Yerba-Stems/dp/B004HVKHV0/",
-      "isPromo": false,
-      "promoKey": "",
-      "promoDetails": ""
-    },
-    {
-      "brand": "Amanda",
-      "title": "Amanda Yerba Mate Tea Traditional 0,5 kg | Yerba Mate Argentina |Detox and energy drink",
-      "weight": "500g",
-      "grams": 500,
-      "price": 5.99,
-      "shop": "Amazon",
-      "url": "https://www.amazon.co.uk/Amanda-Yerba-Traditional-Argentina-energy/dp/B09LRHWXBY/",
-      "isPromo": false,
-      "promoKey": "",
-      "promoDetails": ""
-    },
-    {
-      "brand": "Taragüi",
-      "title": "Yerba Mate Taragui Azul 500g",
-      "weight": "500g",
-      "grams": 500,
-      "price": 5.99,
-      "shop": "Amazon",
-      "url": "https://www.amazon.co.uk/Yerba-Mate-Taragui-Azul-500g/dp/B004HVP738/",
-      "isPromo": false,
-      "promoKey": "",
       "promoDetails": ""
     },
     {
@@ -1455,7 +1370,7 @@
       "grams": 1000,
       "price": 11.99,
       "shop": "eBay",
-      "url": "https://www.ebay.co.uk/itm/202301085300?_skw=yerba+mate+1kg&hash=item2f1a159674:g:eu8AAOSwiz5a5cPB&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiLoYFu3OrpbdNf5iwuQpw%2FN5PajAx6gGhCGbooAIi0xW8zd7xj9jMsfx25SAhXiYfsDm3ACxEP96mAlangwdSoko%2Bvk3lB%2BPv9fXnAM5MWCBArdE5Xo5TmKoqT4lxgRE7GMWbLBAXqZ3TIRSTscL0laQO%2F9eUPHhvrFXCTT2%2FvTF1qZSUTQcMSsl1fnm95t7IrRQZZZmvWUuvTBvE9Qk4XwBH2jwaOrxKyGgZxVmRdplpOihAV%2F12Gv%2BieWKuB%2FEnPu%2Bp5fAeuZziU9UcduuEmrO6%2F%2BjaquVlmZyQhF3Se%2Bug%3D%3D",
+      "url": "https://www.ebay.co.uk/itm/202301085300?_skw=yerba+mate+1kg&hash=item2f1a159674:g:eu8AAOSwiz5a5cPB&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiLoYFu3OrpbdNf5iwuQpw%2FN5PajAx6gGhCGbooAIi0xW8zd7xj9jMsfx25SAhXiYfsDm3ACxEP96mAlangwdSoko%2Bvk3lB%2BPv9fXnAM5MWCBArdE5Xo5TmKoqT4lxgRE7EoIruG1muueYftwRNaex0bW%2FWh2t5G0CRBh0nyHh72o6m%2BhYYwoGYexpFKfU531qMFWg%2F3pxZKLDcrizjqgRjiFn5MMByXMSEbGhihWBAe8WmMQWue%2BMoxU8cnc5SzqV4YtBT80wJ9TG02gwvHERZwHHHxWL5tRjsfFP%2FfLf0QwQ%3D%3D",
       "isPromo": false,
       "promoKey": "envio_gratis",
       "promoDetails": "Envío gratis"
@@ -1497,18 +1412,6 @@
       "promoDetails": "Envío gratis"
     },
     {
-      "brand": "CBSé",
-      "title": "Yerba Mate CBSe Lemon 500g",
-      "weight": "500g",
-      "grams": 500,
-      "price": 6.07,
-      "shop": "Amazon",
-      "url": "https://www.amazon.co.uk/Yerba-Mate-CBSe-Lemon-500g/dp/B00NHXRUB4/",
-      "isPromo": true,
-      "promoKey": "rebajado",
-      "promoDetails": "Rebajado"
-    },
-    {
       "brand": "Verde Mate",
       "title": "Verde Mate Green Energia Guarana 0.5kg",
       "weight": "500g",
@@ -1529,29 +1432,6 @@
       "url": "https://www.matemundo.co.uk/product-eng-1065-Cruz-de-Malta-Elaborada-Con-Palo-0-5kg.html",
       "isPromo": false,
       "promoDetails": ""
-    },
-    {
-      "brand": "El Fuego",
-      "title": "El Fuego Menta Limon 0.5kg",
-      "weight": "500g",
-      "grams": 500,
-      "price": 6.17,
-      "shop": "MateMundo",
-      "url": "https://www.matemundo.co.uk/product-eng-9744-El-Fuego-Menta-Limon-0-5kg.html",
-      "isPromo": false,
-      "promoDetails": ""
-    },
-    {
-      "brand": "Rosamonte",
-      "title": "Rosamonte Yerba Mate Tea Traditional 500g - Maturation time is 12 months | Detox and energy drink | Detox and energy drink",
-      "weight": "500g",
-      "grams": 500,
-      "price": 6.19,
-      "shop": "Amazon",
-      "url": "https://www.amazon.co.uk/%F0%9F%8C%BFRosamonte-Yerba-Mate-Traditional-500g/dp/B094JS46QG/",
-      "isPromo": true,
-      "promoKey": "rebajado",
-      "promoDetails": "Rebajado"
     },
     {
       "brand": "Amanda",
@@ -1588,18 +1468,6 @@
       "isPromo": false,
       "promoKey": "envio_gratis",
       "promoDetails": "Envío gratis"
-    },
-    {
-      "brand": "Taragüi",
-      "title": "Yerba Mate Taragui 500g",
-      "weight": "500g",
-      "grams": 500,
-      "price": 6.3,
-      "shop": "Amazon",
-      "url": "https://www.amazon.co.uk/Yerba-Mate-Taragui-Energy-500g/dp/B008CGX4WA/",
-      "isPromo": true,
-      "promoKey": "rebajado",
-      "promoDetails": "Rebajado"
     },
     {
       "brand": "Verde Mate",
@@ -1648,15 +1516,27 @@
     },
     {
       "brand": "Rosamonte",
-      "title": "Rosamonte - Yerba Mate - 100% Latin Product - Argentine Infusion ZIPPER closure 500g",
-      "weight": "500g",
-      "grams": 500,
-      "price": 6.49,
+      "title": "Yerba Mate Rosamonte Suave 1 kg (2.2 LB) from Argentina",
+      "weight": "1kg",
+      "grams": 1000,
+      "price": 12.82,
       "shop": "Amazon",
-      "url": "https://www.amazon.co.uk/Rosamonte-Product-Argentine-Infusion-Closure/dp/B06XKQ5BB6/",
+      "url": "https://www.amazon.co.uk/Yerba-Mate-Rosamonte-Suave-Argentina/dp/B004A7CJDU/",
       "isPromo": false,
       "promoKey": "",
       "promoDetails": ""
+    },
+    {
+      "brand": "Rosamonte",
+      "title": "Yerba Mate Rosamonte Especial 1Kg (With Stems)",
+      "weight": "1kg",
+      "grams": 1000,
+      "price": 12.95,
+      "shop": "eBay",
+      "url": "https://www.ebay.co.uk/itm/389894850714?_skw=yerba+mate+1kg&hash=item5ac78b489a:g:tGkAAeSw0lVp3~zj",
+      "isPromo": false,
+      "promoKey": "envio_gratis",
+      "promoDetails": "Envío gratis"
     },
     {
       "brand": "Piporé",
@@ -1677,7 +1557,7 @@
       "grams": 1000,
       "price": 12.99,
       "shop": "Amazon",
-      "url": "https://www.amazon.co.uk/Canarias-Yerba-Mate-Traditional-Brazil/dp/B094JRVXCW/",
+      "url": "https://www.amazon.co.uk/dp/B094JRVXCW/",
       "isPromo": false,
       "promoKey": "",
       "promoDetails": ""
@@ -1690,6 +1570,18 @@
       "price": 12.99,
       "shop": "Amazon",
       "url": "https://www.amazon.co.uk/dp/B00LUXV9S8/",
+      "isPromo": false,
+      "promoKey": "",
+      "promoDetails": ""
+    },
+    {
+      "brand": "Canarias",
+      "title": "Yerba Mate Canarias 1kg",
+      "weight": "1kg",
+      "grams": 1000,
+      "price": 12.99,
+      "shop": "Amazon",
+      "url": "https://www.amazon.co.uk/Canarias-SYNCHKG023960-Yerba-Mate-1kg/dp/B004OUN1PS/",
       "isPromo": false,
       "promoKey": "",
       "promoDetails": ""
@@ -1719,28 +1611,40 @@
       "promoDetails": ""
     },
     {
-      "brand": "Canarias",
-      "title": "Yerba Mate Canarias 1kg",
-      "weight": "1kg",
-      "grams": 1000,
-      "price": 13.12,
+      "brand": "CBSé",
+      "title": "Yerba Mate CBSé Guarana Energy 500g",
+      "weight": "500g",
+      "grams": 500,
+      "price": 6.59,
       "shop": "Amazon",
-      "url": "https://www.amazon.co.uk/Canarias-SYNCHKG023960-Yerba-Mate-1kg/dp/B004OUN1PS/",
+      "url": "https://www.amazon.co.uk/Yerba-Mate-CBS%C3%A9-Guarana-Energy/dp/B01ETFETTE/",
       "isPromo": false,
       "promoKey": "",
       "promoDetails": ""
     },
     {
-      "brand": "Kraus",
-      "title": "Yerba Mate Kraus Gaucho 500g Extra Strong Blend",
+      "brand": "Playadito",
+      "title": "Yerba Mate Playadito Original 500gr, Pack of 1 - Argentina Loose Leaf Matte Blend With Stems and Leaves, Argentinian Tea",
       "weight": "500g",
       "grams": 500,
-      "price": 6.92,
+      "price": 6.6,
       "shop": "Amazon",
-      "url": "https://www.amazon.co.uk/Yerba-Kraus-Gaucho-Extra-Strong/dp/B007EMY0GM/",
+      "url": "https://www.amazon.co.uk/Playadito-Yerba-Mate-500gm/dp/B006JYGURS/",
       "isPromo": true,
       "promoKey": "rebajado",
       "promoDetails": "Rebajado"
+    },
+    {
+      "brand": "Cruz de Malta",
+      "title": "Yerba Mate Tea Cruz De Malta 1Kg with Stems Gourmet Herbal Beverage",
+      "weight": "1kg",
+      "grams": 1000,
+      "price": 13.61,
+      "shop": "eBay",
+      "url": "https://www.ebay.co.uk/itm/358888314489?_skw=yerba+mate+1kg&hash=item538f691679:g:gbQAAeSwZnFqc2uN",
+      "isPromo": false,
+      "promoKey": "envio_gratis",
+      "promoDetails": "Envío gratis"
     },
     {
       "brand": "Soul Mate",
@@ -1801,6 +1705,54 @@
       "promoDetails": ""
     },
     {
+      "brand": "Amanda",
+      "title": "Yerba Mate Amanda Roja 500g",
+      "weight": "500g",
+      "grams": 500,
+      "price": 7.23,
+      "shop": "Amazon",
+      "url": "https://www.amazon.co.uk/Yerba-Mate-Amanda-Roja-500g/dp/B006F31P28/",
+      "isPromo": false,
+      "promoKey": "",
+      "promoDetails": ""
+    },
+    {
+      "brand": "Taragüi",
+      "title": "Taragui Roja Loose Leaf Yerba Mate with Stems 500g",
+      "weight": "500g",
+      "grams": 500,
+      "price": 7.23,
+      "shop": "Amazon",
+      "url": "https://www.amazon.co.uk/Taragui-Roja-Loose-Yerba-Stems/dp/B004HVKHV0/",
+      "isPromo": false,
+      "promoKey": "",
+      "promoDetails": ""
+    },
+    {
+      "brand": "Amanda",
+      "title": "Amanda Yerba Mate Tea Traditional 0,5 kg | Yerba Mate Argentina |Detox and energy drink",
+      "weight": "500g",
+      "grams": 500,
+      "price": 7.23,
+      "shop": "Amazon",
+      "url": "https://www.amazon.co.uk/Amanda-Yerba-Traditional-Argentina-energy/dp/B09LRHWXBY/",
+      "isPromo": false,
+      "promoKey": "",
+      "promoDetails": ""
+    },
+    {
+      "brand": "Taragüi",
+      "title": "Yerba Mate Taragui Azul 500g",
+      "weight": "500g",
+      "grams": 500,
+      "price": 7.23,
+      "shop": "Amazon",
+      "url": "https://www.amazon.co.uk/Yerba-Mate-Taragui-Azul-500g/dp/B004HVP738/",
+      "isPromo": false,
+      "promoKey": "",
+      "promoDetails": ""
+    },
+    {
       "brand": "CBSé",
       "title": "Yerba Mate CBSe Hierbas Serranas 1kg Mint Herbal Loose Leaf Tea with Stems",
       "weight": "1kg",
@@ -1813,13 +1765,13 @@
       "promoDetails": "Envío gratis"
     },
     {
-      "brand": "Liebig",
-      "title": "Yerba Mate Liebig 500g – 1 Pack, Loose Leaf Mate Tea from Argentina, Natural Energy Drink, Coffee Alternative, Hot or Cold Infusion",
+      "brand": "CBSé",
+      "title": "Yerba Mate CBSe Lemon 500g",
       "weight": "500g",
       "grams": 500,
-      "price": 7.33,
+      "price": 7.25,
       "shop": "Amazon",
-      "url": "https://www.amazon.co.uk/Liebig-Yerba-Mate-500g/dp/B006LLXIEC/",
+      "url": "https://www.amazon.co.uk/Yerba-Mate-CBSe-Lemon-500g/dp/B00NHXRUB4/",
       "isPromo": true,
       "promoKey": "rebajado",
       "promoDetails": "Rebajado"
@@ -1880,6 +1832,18 @@
       "promoDetails": ""
     },
     {
+      "brand": "Rosamonte",
+      "title": "Rosamonte Yerba Mate Tea Traditional 500g - Maturation time is 12 months | Detox and energy drink | Detox and energy drink",
+      "weight": "500g",
+      "grams": 500,
+      "price": 7.47,
+      "shop": "Amazon",
+      "url": "https://www.amazon.co.uk/%F0%9F%8C%BFRosamonte-Yerba-Mate-Traditional-500g/dp/B094JS46QG/",
+      "isPromo": true,
+      "promoKey": "rebajado",
+      "promoDetails": "Rebajado"
+    },
+    {
       "brand": "Canarias",
       "title": "Canarias Yerba Mate 1Kg",
       "weight": "1kg",
@@ -1892,25 +1856,13 @@
       "promoDetails": "Envío gratis"
     },
     {
-      "brand": "CBSé",
-      "title": "Yerba Mate CBSe Valley Fruits 500g",
+      "brand": "Taragüi",
+      "title": "Yerba Mate Taragui 500g",
       "weight": "500g",
       "grams": 500,
-      "price": 7.59,
+      "price": 7.6,
       "shop": "Amazon",
-      "url": "https://www.amazon.co.uk/Yerba-Mate-CBSe-Valley-Fruits/dp/B00YH3MG5S/",
-      "isPromo": false,
-      "promoKey": "",
-      "promoDetails": ""
-    },
-    {
-      "brand": "Pajarito",
-      "title": "Yerba Mate Pajarito Mint/Lemon 500g",
-      "weight": "500g",
-      "grams": 500,
-      "price": 7.67,
-      "shop": "Amazon",
-      "url": "https://www.amazon.co.uk/Yerba-Mate-Pajarito-Mint-Lemon/dp/B00512EG0M/",
+      "url": "https://www.amazon.co.uk/Yerba-Mate-Taragui-Energy-500g/dp/B008CGX4WA/",
       "isPromo": true,
       "promoKey": "rebajado",
       "promoDetails": "Rebajado"
@@ -1922,10 +1874,22 @@
       "grams": 1000,
       "price": 15.49,
       "shop": "eBay",
-      "url": "https://www.ebay.co.uk/itm/231272724216?_skw=yerba+mate+1kg&hash=item35d8edb6f8:g:FgoAAMXQL99SbY8d&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiLqpeqnPGHPnnFhUkF2qiRC%2FDrQRXYjk70yJlFgzneVytrUiI3WMwoGgrEA3TriDCNVR8Ct7z9lppgC3OKQjG9Id1j4BAeP3jVfEdZrahr3bUNbIBN%2BowzdQk7HXlImL4NdLRxeMkTZ8Q0LdDzqAVVNuoHs%2BtAwYHeE7wDMhm9mFRc5BJ9LTJhZd9f3P0hpmCdRk%2BnqtRIhRlEMoz1R0dyRV87AtvbdbgS1zv8ozgl%2B1%2BsIw3e54WGNj7zsw%2BBTSTbKJ9swCO5Tfs17HtSyNsB29MhvjknN2VI2f9EodSs9ng%3D%3D",
+      "url": "https://www.ebay.co.uk/itm/231272724216?_skw=yerba+mate+1kg&hash=item35d8edb6f8:g:FgoAAMXQL99SbY8d",
       "isPromo": false,
       "promoKey": "envio_gratis",
       "promoDetails": "Envío gratis"
+    },
+    {
+      "brand": "Rosamonte",
+      "title": "Rosamonte - Yerba Mate - 100% Latin Product - Argentine Infusion ZIPPER closure 500g",
+      "weight": "500g",
+      "grams": 500,
+      "price": 7.83,
+      "shop": "Amazon",
+      "url": "https://www.amazon.co.uk/Rosamonte-Product-Argentine-Infusion-Closure/dp/B06XKQ5BB6/",
+      "isPromo": false,
+      "promoKey": "",
+      "promoDetails": ""
     },
     {
       "brand": "Verde Mate",
@@ -1959,6 +1923,18 @@
       "price": 7.99,
       "shop": "eBay",
       "url": "https://www.ebay.co.uk/itm/231128278683?_skw=yerba+mate+500g&hash=item35d051a69b:g:UTwAAOSwJDtgo8CI",
+      "isPromo": false,
+      "promoKey": "envio_gratis",
+      "promoDetails": "Envío gratis"
+    },
+    {
+      "brand": "Taragüi",
+      "title": "Taragui Yerba Mate 1kg Roja with Stems Argentine Tea Brew Loose Leaf Energy",
+      "weight": "1kg",
+      "grams": 1000,
+      "price": 15.99,
+      "shop": "eBay",
+      "url": "https://www.ebay.co.uk/itm/287534031511?_skw=yerba+mate+1kg&hash=item42f25d2297:g:OokAAeSwZClq~tZT",
       "isPromo": false,
       "promoKey": "envio_gratis",
       "promoDetails": "Envío gratis"
@@ -2011,16 +1987,16 @@
       "promoDetails": "Envío gratis"
     },
     {
-      "brand": "Playadito",
-      "title": "Playadito Yerba Mate Despalada 500g – 1 Pack, Strong Loose Leaf Mate Tea from Argentina, Natural Energy Drink, Coffee Alternative, No Stems",
+      "brand": "Kraus",
+      "title": "Yerba Mate Kraus Gaucho 500g Extra Strong Blend",
       "weight": "500g",
       "grams": 500,
-      "price": 8.31,
+      "price": 8.35,
       "shop": "Amazon",
-      "url": "https://www.amazon.co.uk/Yerba-Playadito-Despalada-Without-Stems/dp/B01CNDDKEY/",
-      "isPromo": false,
-      "promoKey": "",
-      "promoDetails": ""
+      "url": "https://www.amazon.co.uk/Yerba-Kraus-Gaucho-Extra-Strong/dp/B007EMY0GM/",
+      "isPromo": true,
+      "promoKey": "rebajado",
+      "promoDetails": "Rebajado"
     },
     {
       "brand": "Soul Mate",
@@ -2058,30 +2034,6 @@
       "promoDetails": "Envío gratis"
     },
     {
-      "brand": "CBSé",
-      "title": "Yerba Mate CBSe Tropical Fruits 500g",
-      "weight": "500g",
-      "grams": 500,
-      "price": 8.54,
-      "shop": "Amazon",
-      "url": "https://www.amazon.co.uk/Yerba-Mate-CBSe-Tropical-Fruits/dp/B00YH3GE6U/",
-      "isPromo": false,
-      "promoKey": "",
-      "promoDetails": ""
-    },
-    {
-      "brand": "CBSé",
-      "title": "Yerba Mate CBSe Forest Fruits 500g",
-      "weight": "500g",
-      "grams": 500,
-      "price": 8.54,
-      "shop": "Amazon",
-      "url": "https://www.amazon.co.uk/Yerba-Mate-CBSe-Forest-Fruits/dp/B00YH3US4E/",
-      "isPromo": false,
-      "promoKey": "",
-      "promoDetails": ""
-    },
-    {
       "brand": "Nobleza Gaucha",
       "title": "Yerba Mate 500g – Natural Herbal Tea – Nobleza Gaucha – Argentina – 2025 Stock",
       "weight": "500g",
@@ -2094,6 +2046,18 @@
       "promoDetails": "Envío gratis"
     },
     {
+      "brand": "Liebig",
+      "title": "Yerba Mate Liebig 500g – 1 Pack, Loose Leaf Mate Tea from Argentina, Natural Energy Drink, Coffee Alternative, Hot or Cold Infusion",
+      "weight": "500g",
+      "grams": 500,
+      "price": 8.68,
+      "shop": "Amazon",
+      "url": "https://www.amazon.co.uk/Liebig-Yerba-Mate-500g/dp/B006LLXIEC/",
+      "isPromo": true,
+      "promoKey": "rebajado",
+      "promoDetails": "Rebajado"
+    },
+    {
       "brand": "Taragüi",
       "title": "Yerba Mate Taragui Azul 500g Argentina Sin Palo",
       "weight": "500g",
@@ -2104,18 +2068,6 @@
       "isPromo": false,
       "promoKey": "envio_gratis",
       "promoDetails": "Envío gratis"
-    },
-    {
-      "brand": "Taragüi",
-      "title": "Yerba Mate Taragui Tropical with Passionfruit 500g",
-      "weight": "500g",
-      "grams": 500,
-      "price": 8.76,
-      "shop": "Amazon",
-      "url": "https://www.amazon.co.uk/Yerba-Mate-Taragui-Tropical-Passionfruit/dp/B00S9P4DFQ/",
-      "isPromo": false,
-      "promoKey": "",
-      "promoDetails": ""
     },
     {
       "brand": "CBSé",
@@ -2203,24 +2155,24 @@
     },
     {
       "brand": "CBSé",
-      "title": "Yerba Mate CBSe Silueta Herbal Tea 500g",
-      "weight": "500g",
-      "grams": 500,
-      "price": 8.99,
-      "shop": "eBay",
-      "url": "https://www.ebay.co.uk/itm/232395755568?_skw=yerba+mate+500g&hash=item361bddd030:g:VSwAAOSwpDZjUo5u",
-      "isPromo": false,
-      "promoKey": "envio_gratis",
-      "promoDetails": "Envío gratis"
-    },
-    {
-      "brand": "CBSé",
       "title": "Yerba Mate CBSe Hierbas Serranas Mint 500g",
       "weight": "500g",
       "grams": 500,
       "price": 8.99,
       "shop": "eBay",
       "url": "https://www.ebay.co.uk/itm/231995305556?_skw=yerba+mate+500g&hash=item3603ff6e54:g:usMAAOSwXl1jUVqd",
+      "isPromo": false,
+      "promoKey": "envio_gratis",
+      "promoDetails": "Envío gratis"
+    },
+    {
+      "brand": "CBSé",
+      "title": "Yerba Mate CBSe Silueta Herbal Tea 500g",
+      "weight": "500g",
+      "grams": 500,
+      "price": 8.99,
+      "shop": "eBay",
+      "url": "https://www.ebay.co.uk/itm/232395755568?_skw=yerba+mate+500g&hash=item361bddd030:g:VSwAAOSwpDZjUo5u",
       "isPromo": false,
       "promoKey": "envio_gratis",
       "promoDetails": "Envío gratis"
@@ -2298,6 +2250,30 @@
       "promoDetails": "Envío gratis"
     },
     {
+      "brand": "Canarias",
+      "title": "Yerba Mate Canarias with Green Tea and Ginger 1kg Loose Leaf Tea Blend",
+      "weight": "1kg",
+      "grams": 1000,
+      "price": 17.99,
+      "shop": "eBay",
+      "url": "https://www.ebay.co.uk/itm/233570839790?_skw=yerba+mate+1kg&hash=item3661e82cee:g:vw8AAOSwPeBepROw",
+      "isPromo": false,
+      "promoKey": "envio_gratis",
+      "promoDetails": "Envío gratis"
+    },
+    {
+      "brand": "CBSé",
+      "title": "Yerba Mate CBSe Valley Fruits 500g",
+      "weight": "500g",
+      "grams": 500,
+      "price": 9.06,
+      "shop": "Amazon",
+      "url": "https://www.amazon.co.uk/Yerba-Mate-CBSe-Valley-Fruits/dp/B00YH3MG5S/",
+      "isPromo": false,
+      "promoKey": "",
+      "promoDetails": ""
+    },
+    {
       "brand": "La Merced",
       "title": "Premium Yerba Mate La Merced Campo Sur 500g a Smoother Blend",
       "weight": "500g",
@@ -2308,6 +2284,30 @@
       "isPromo": false,
       "promoKey": "envio_gratis",
       "promoDetails": "Envío gratis"
+    },
+    {
+      "brand": "Pajarito",
+      "title": "Yerba Mate Pajarito Mint/Lemon 500g",
+      "weight": "500g",
+      "grams": 500,
+      "price": 9.26,
+      "shop": "Amazon",
+      "url": "https://www.amazon.co.uk/Yerba-Mate-Pajarito-Mint-Lemon/dp/B00512EG0M/",
+      "isPromo": true,
+      "promoKey": "rebajado",
+      "promoDetails": "Rebajado"
+    },
+    {
+      "brand": "Playadito",
+      "title": "Playadito Yerba Mate Despalada 500g – 1 Pack, Strong Loose Leaf Mate Tea from Argentina, Natural Energy Drink, Coffee Alternative, No Stems",
+      "weight": "500g",
+      "grams": 500,
+      "price": 9.47,
+      "shop": "Amazon",
+      "url": "https://www.amazon.co.uk/Yerba-Playadito-Despalada-Without-Stems/dp/B01CNDDKEY/",
+      "isPromo": false,
+      "promoKey": "",
+      "promoDetails": ""
     },
     {
       "brand": "Amanda",
@@ -2359,18 +2359,6 @@
     },
     {
       "brand": "Kraus",
-      "title": "Gourmet Organic Yerba Mate Kraus Bio Mate Low Dust Content 500gr",
-      "weight": "500g",
-      "grams": 500,
-      "price": 10,
-      "shop": "Amazon",
-      "url": "https://www.amazon.co.uk/Kraus-Organic-Gourmet-500gr/dp/B07TRNCLXL/",
-      "isPromo": false,
-      "promoKey": "",
-      "promoDetails": ""
-    },
-    {
-      "brand": "Kraus",
       "title": "Kraus Gaucho Yerba Mate 500g Unsmoked Strong Blend Without Stems",
       "weight": "500g",
       "grams": 500,
@@ -2380,6 +2368,30 @@
       "isPromo": false,
       "promoKey": "envio_gratis",
       "promoDetails": "Envío gratis"
+    },
+    {
+      "brand": "CBSé",
+      "title": "Yerba Mate CBSe Tropical Fruits 500g",
+      "weight": "500g",
+      "grams": 500,
+      "price": 10.2,
+      "shop": "Amazon",
+      "url": "https://www.amazon.co.uk/Yerba-Mate-CBSe-Tropical-Fruits/dp/B00YH3GE6U/",
+      "isPromo": false,
+      "promoKey": "",
+      "promoDetails": ""
+    },
+    {
+      "brand": "CBSé",
+      "title": "Yerba Mate CBSe Forest Fruits 500g",
+      "weight": "500g",
+      "grams": 500,
+      "price": 10.2,
+      "shop": "Amazon",
+      "url": "https://www.amazon.co.uk/Yerba-Mate-CBSe-Forest-Fruits/dp/B00YH3US4E/",
+      "isPromo": false,
+      "promoKey": "",
+      "promoDetails": ""
     },
     {
       "brand": "CBSé",
@@ -2416,6 +2428,18 @@
       "isPromo": false,
       "promoKey": "envio_gratis",
       "promoDetails": "Envío gratis"
+    },
+    {
+      "brand": "Taragüi",
+      "title": "Yerba Mate Taragui Tropical with Passionfruit 500g",
+      "weight": "500g",
+      "grams": 500,
+      "price": 10.57,
+      "shop": "Amazon",
+      "url": "https://www.amazon.co.uk/Yerba-Mate-Taragui-Tropical-Passionfruit/dp/B00S9P4DFQ/",
+      "isPromo": false,
+      "promoKey": "",
+      "promoDetails": ""
     },
     {
       "brand": "Taragüi",
@@ -2465,18 +2489,6 @@
       "promoDetails": "Envío gratis"
     },
     {
-      "brand": "Kraus",
-      "title": "Yerba Mate Kraus Bio Mate Organic 500g",
-      "weight": "500g",
-      "grams": 500,
-      "price": 11,
-      "shop": "Amazon",
-      "url": "https://www.amazon.co.uk/Yerba-Mate-Kraus-Organic-500g/dp/B004B61HWE/",
-      "isPromo": false,
-      "promoKey": "",
-      "promoDetails": ""
-    },
-    {
       "brand": "Guarani",
       "title": "Yerba Mate Kurupi Clasica 500g Paraguay Te Guarani",
       "weight": "500g",
@@ -2484,6 +2496,18 @@
       "price": 11.24,
       "shop": "eBay",
       "url": "https://www.ebay.co.uk/itm/371669176203?_skw=yerba+mate+500g&hash=item5689358f8b:g:ZDIAAOSw~0JjUpI7",
+      "isPromo": false,
+      "promoKey": "envio_gratis",
+      "promoDetails": "Envío gratis"
+    },
+    {
+      "brand": "Guarani",
+      "title": "Yerba Mate Guarani Energy Energia Despalada Mint & Lemon Elaborada 500g Booster",
+      "weight": "500g",
+      "grams": 500,
+      "price": 11.49,
+      "shop": "eBay",
+      "url": "https://www.ebay.co.uk/itm/264211878315?_skw=yerba+mate+500g&hash=item3d844151ab:g:D2MAAOSwcHlg4zgu",
       "isPromo": false,
       "promoKey": "envio_gratis",
       "promoDetails": "Envío gratis"
@@ -2507,7 +2531,7 @@
       "grams": 500,
       "price": 12.49,
       "shop": "eBay",
-      "url": "https://www.ebay.co.uk/itm/237145241551?_skw=yerba+mate+500g&hash=item3736f537cf:g:zh0AAOSwK6RZHbLt",
+      "url": "https://www.ebay.co.uk/itm/237145241551?_skw=yerba+mate+500g&hash=item3736f537cf:g:zh0AAOSwK6RZHbLt&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiKPdSSOvKOvyNl2Ft7U83R1fg1SqkaE850u1lHRHTDa3I9fPGUmHGGEfYGeimpFv1%2BqUORmyAhmjx7bf2y2ce%2BR3Y1cCdHDG1Gkj%2B7sTLdMvXZd7s%2BR8%2FNVhJHS%2FdmNmkmWFKRU0OEjp1p7mifYcn5tPQ4IxCag27JrmsZEB7QRy%2BPheBhT8r9HljukPpxzyyx8qZXlhtT7WdHHmXISU8Fxt1mV6vv%2FfX8E0Gx5xggdgGvGikw3B41glfcBO86LBK5XP4UrsSeeJn%2FP2jJWwHgyJcE71gfPcJgaSCRLGrDqrw%3D%3D",
       "isPromo": false,
       "promoKey": "envio_gratis",
       "promoDetails": "Envío gratis"
@@ -2538,10 +2562,22 @@
     },
     {
       "brand": "Kraus",
+      "title": "Yerba Mate Kraus Bio Mate Organic 500g",
+      "weight": "500g",
+      "grams": 500,
+      "price": 13.27,
+      "shop": "Amazon",
+      "url": "https://www.amazon.co.uk/Yerba-Mate-Kraus-Organic-500g/dp/B004B61HWE/",
+      "isPromo": false,
+      "promoKey": "",
+      "promoDetails": ""
+    },
+    {
+      "brand": "Kraus",
       "title": "Yerba Mate Kraus Pure Leaf Organic 500g",
       "weight": "500g",
       "grams": 500,
-      "price": 14.56,
+      "price": 17.75,
       "shop": "Amazon",
       "url": "https://www.amazon.co.uk/Yerba-Mate-Kraus-Organic-1x500g/dp/B00K1F25OS/",
       "isPromo": false,
@@ -2553,7 +2589,7 @@
       "title": "Verde Mate Green Mas IQ Tea 500g, Yerba Mate from Brazil, Natural Caffeine, Unsmoked, Vegan, Gluten Free",
       "weight": "500g",
       "grams": 500,
-      "price": 15.99,
+      "price": 19.29,
       "shop": "Amazon",
       "url": "https://www.amazon.co.uk/Verde-Ginseng-Pineapple-Cornflower-Flavourings/dp/B077GG3BQQ/",
       "isPromo": false,
